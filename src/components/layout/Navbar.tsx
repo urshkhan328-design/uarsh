@@ -116,13 +116,12 @@ export function Navbar() {
           </div>
 
           {/* Center: Wordmark */}
-          <Link
-            href="/"
-            className="font-editorial text-2xl sm:text-3xl tracking-[0.22em] font-semibold text-[#0B0B0B] uppercase shrink-0"
-          >
-            Luxe<span className="text-[#C5A059]">Cart</span>
-          </Link>
-
+<Link
+  href="/"
+  className="font-editorial text-2xl sm:text-3xl tracking-[0.22em] font-semibold text-[#0B0B0B] uppercase shrink-0"
+>
+  UAR<span className="text-[#C5A059]">SH</span>
+</Link>
           {/* Right: Actions */}
           <div className="flex items-center gap-1 sm:gap-3">
             <button
