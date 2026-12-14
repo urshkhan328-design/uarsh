@@ -53,7 +53,7 @@ export function CartDrawer() {
             <div className="flex items-center justify-between px-6 py-5 border-b border-black/10 bg-white">
               <div>
                 <p className="text-[11px] uppercase tracking-[0.2em] text-[#9C7938]">
-                  Private Selection
+                  UARSH COLLECTION
                 </p>
                 <h2 className="font-editorial text-2xl font-semibold tracking-wide">
                   Shopping Bag ({resolvedItems.reduce((a, b) => a + b.quantity, 0)})
@@ -158,8 +158,11 @@ export function CartDrawer() {
                             </button>
                           </div>
 
-                          <p className="text-sm font-medium">
-                            {formatPrice(product.price * quantity)}
+                          <p className="text-sm font-medium text-[#9C7938]">
+  {product.priceOnRequest
+    ? "Price on Request"
+    : formatPrice(product.price * quantity)}
+</p>
                           </p>
                         </div>
                       </div>
@@ -176,9 +179,9 @@ export function CartDrawer() {
                   <span className="text-[#6E6A63] uppercase tracking-[0.14em] text-xs">
                     Subtotal
                   </span>
-                  <span className="font-editorial text-2xl font-semibold">
-                    {formatPrice(cartSubtotal)}
-                  </span>
+                  <span className="font-editorial text-sm font-semibold text-[#9C7938]">
+  Price on Request
+</span>
                 </div>
                 <p className="text-xs text-[#6E6A63]">
                   Complimentary white-glove delivery & privilege codes calculated in bag or checkout.
