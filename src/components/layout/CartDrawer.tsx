@@ -163,7 +163,7 @@ export function CartDrawer() {
     ? "Price on Request"
     : formatPrice(product.price * quantity)}
 </p>
-                          </p>
+                          
                         </div>
                       </div>
                     </li>
