@@ -34,20 +34,11 @@ const ORDER_STATUSES: OrderStatus[] = [
 ];
 
 const STUDIO_IMAGE_PRESETS = [
-  { label: "Cashmere Coat", value: "/images/products/fashion-coat.jpg" },
-  { label: "Silk Slip Dress", value: "/images/products/fashion-dress.jpg" },
-  { label: "Tuxedo Blazer", value: "/images/products/fashion-blazer.jpg" },
-  { label: "Automatic Watch", value: "/images/products/watch-chronometre.jpg" },
-  { label: "Rose Gold Watch", value: "/images/products/watch-lumiere.jpg" },
-  { label: "Tortoiseshell Sunglasses", value: "/images/products/accessory-sunglasses.jpg" },
-  { label: "Cashmere Scarf", value: "/images/products/accessory-scarf.jpg" },
-  { label: "Calfskin Tote", value: "/images/products/bag-tote.jpg" },
-  { label: "Lambskin Clutch", value: "/images/products/bag-clutch.jpg" },
-  { label: "Leather Weekender", value: "/images/products/bag-weekender.jpg" },
-  { label: "Carrara Marble Lamp", value: "/images/products/home-lamp.jpg" },
-  { label: "Crystal Candle", value: "/images/products/home-candle.jpg" },
-  { label: "Renewal Serum", value: "/images/products/beauty-serum.jpg" },
-  { label: "Extrait de Parfum", value: "/images/products/beauty-parfum.jpg" },
+  { label: "UARSH Design 001", value: "/images/uarsh-001.jpg" },
+  { label: "UARSH Design 002", value: "/images/uarsh-002.jpg" },
+  { label: "UARSH Design 003", value: "/images/uarsh-003.jpg" },
+  { label: "UARSH Design 004", value: "/images/uarsh-004.jpg" },
+  { label: "UARSH Design 005", value: "/images/uarsh-005.jpg" },
 ];
 
 export function AdminClient() {
@@ -85,8 +76,8 @@ export function AdminClient() {
       description: "",
       price: 1200,
       compareAtPrice: undefined,
-      category: "fashion",
-      image: "/images/products/fashion-coat.jpg",
+      category: "womens-clothing",
+      image: "/images/uarsh-001.jpg",
       badge: "New Arrival",
       stockCount: 10,
       featured: false,
@@ -132,8 +123,8 @@ export function AdminClient() {
       description: "",
       price: 1250,
       compareAtPrice: undefined,
-      category: "fashion",
-      image: "/images/products/fashion-coat.jpg",
+      category: "womens-clothing",
+      image: "/images/uarsh-001.jpg",
       badge: "New Arrival",
       stockCount: 10,
       featured: false,

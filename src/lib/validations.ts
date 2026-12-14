@@ -68,13 +68,9 @@ export const adminProductSchema = z.object({
     z.number().positive("Compare-at price must be positive.").optional()
   ),
   category: z.enum([
-    "fashion",
-    "watches",
-    "accessories",
-    "bags",
-    "home-decor",
-    "beauty",
-  ]),
+  "mens-clothing",
+  "womens-clothing",
+]),
   image: z.string().trim().min(1, "Product image path or URL is required."),
   badge: z
     .enum(["None", "Atelier", "Limited Edition", "Bestseller", "New Arrival"])
