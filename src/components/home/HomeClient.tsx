@@ -43,13 +43,13 @@ export function HomeClient() {
             </span>
           </div>
 
-          <h1 className="font-editorial text-5xl sm:text-6xl lg:text-7xl font-normal leading-[1.08] tracking-tight text-white">
-            UARSH —{" "}
-            <span className="italic text-[#D8B979]">
-              Elegance
-            </span>
-            {" "}in Every Stitch.
-          </h1>
+          <h1 className="font-editorial text-5xl sm:text-6xl lg:text-6xl xl:text-7xl font-normal leading-[1.08] tracking-tight text-white">
+  <span className="block">UARSH —</span>
+  <span className="block">
+    <span className="italic text-[#D8B979]">Elegance</span>
+    {" "}in Every Stitch.
+  </span>
+</h1>
 
           <p className="text-base sm:text-lg text-white/70 leading-relaxed max-w-lg font-light">
             Discover timeless women's clothing, beautifully crafted designs,
