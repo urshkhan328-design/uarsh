@@ -34,7 +34,7 @@ export function HomeClient() {
             duration: 0.75,
             ease: [0.22, 1, 0.36, 1],
           }}
-          className="max-w-xl space-y-7"
+          className="max-w-2xl space-y-7"
         >
           <div className="inline-flex items-center gap-2.5 border border-[#C5A059]/50 bg-[#0B0B0B] px-4 py-2">
             <Sparkles className="w-3.5 h-3.5 text-[#C5A059]" />
@@ -43,9 +43,9 @@ export function HomeClient() {
             </span>
           </div>
 
-          <h1 className="font-editorial text-5xl sm:text-6xl lg:text-6xl xl:text-7xl font-normal leading-[1.08] tracking-tight text-white">
+          <h1 className="font-editorial text-5xl sm:text-5xl lg:text-5xl xl:text-5xl font-normal leading-[1.08] tracking-tight text-white">
   <span className="block">UARSH —</span>
-  <span className="block">
+  <span className="block lg:whitespace-nowrap">
     <span className="italic text-[#D8B979]">Elegance</span>
     {" "}in Every Stitch.
   </span>
@@ -77,7 +77,10 @@ export function HomeClient() {
     </div>
 
     {/* RIGHT IMAGE */}
-    <div className="relative order-2 min-h-[380px] lg:min-h-full overflow-hidden">
+    <div
+  className="relative order-2 min-h-[380px] lg:min-h-full overflow-hidden"
+  style={{ position: "relative" }}
+>
       <Image
         src="/images/uarsh-001.jpg"
         alt="UARSH Women's Fashion Collection"

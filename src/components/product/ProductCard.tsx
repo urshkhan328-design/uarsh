@@ -27,7 +27,7 @@ export function ProductCard({ product, index = 0 }: ProductCardProps) {
       className="group flex flex-col bg-white border border-black/8 hover:border-[#C5A059]/70 transition-colors duration-300"
     >
       <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#F1ECE2]">
-        <Link href={`/product/${product.slug}`} className="block w-full h-full">
+        <Link href={`/product/${product.slug}`} className="relative block w-full h-full">
           <Image
             src={product.image}
             alt={product.name}
