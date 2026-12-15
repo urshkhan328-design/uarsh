@@ -22,63 +22,82 @@ export function HomeClient() {
     <div className="flex flex-col">
       {/* 1. Large Editorial Hero Banner */}
       <section className="relative bg-[#0B0B0B] text-[#FAF8F4] overflow-hidden">
-        <div className="relative min-h-[420px] lg:min-h-[480px] flex items-center">
-          <Image
-            src="/images/uarsh-001.jpg"
-            alt="UARSH Autumn Winter Atelier Collection"
-            fill
-            priority
-            sizes="100vw"
-            className="object-contain scale-[1.12] object-center opacity-72"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0B0B0B]/92 via-[#0B0B0B]/58 to-transparent" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#0B0B0B]/80 via-transparent to-transparent" />
+  <div className="grid lg:grid-cols-2 min-h-[600px] lg:min-h-[650px]">
 
-          <div className="luxury-container relative z-10 py-8 lg:py-10">
-            <motion.div
-              initial={{ opacity: 0, y: 24 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
-              className="max-w-2xl space-y-6"
-            >
-              <div className="inline-flex items-center gap-2.5 border border-[#C5A059]/50 bg-[#0B0B0B]/60 backdrop-blur-sm px-4 py-1.5">
-                <Sparkles className="w-3.5 h-3.5 text-[#C5A059]" aria-hidden="true" />
-                <span className="text-[11px] uppercase tracking-[0.26em] text-[#C5A059]">
-                  UARSH · Women's Fashion Collection
-                </span>
-              </div>
-
-              <h1 className="font-editorial text-5xl sm:text-6xl lg:text-7xl font-normal leading-[1.03] tracking-tight text-white">
-                UARSH —{" "}
-                <span className="italic text-[#D8B979]">Elegance</span>
-                {" "}in Every Stitch.
-              </h1>
-
-              <p className="text-base sm:text-lg text-white/75 leading-relaxed max-w-xl font-light">
-                Discover timeless women's clothing, beautifully crafted designs,
-                elegant details, and refined fabrics from the UARSH collection.
-              </p>
-
-              <div className="flex flex-wrap items-center gap-4 pt-3">
-                <Link
-                  href="/shop"
-                  className="px-8 py-4 bg-[#C5A059] text-[#0B0B0B] text-xs uppercase tracking-[0.22em] font-semibold hover:bg-[#D8B979] transition-colors inline-flex items-center gap-2.5"
-                >
-                  Explore UARSH Collection
-                  <ArrowRight className="w-4 h-4" />
-                </Link>
-                <Link
-                  href="/categories"
-                  className="px-8 py-4 border border-white/30 bg-white/5 backdrop-blur-xs text-white text-xs uppercase tracking-[0.22em] hover:border-[#C5A059] hover:text-[#C5A059] transition-colors"
-                >
-                  Shop Now
-                </Link>
-              </div>
-            </motion.div>
+    {/* LEFT CONTENT */}
+    <div className="relative flex items-center order-1">
+      <div className="luxury-container relative z-10 py-16 lg:py-20">
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{
+            duration: 0.75,
+            ease: [0.22, 1, 0.36, 1],
+          }}
+          className="max-w-xl space-y-7"
+        >
+          <div className="inline-flex items-center gap-2.5 border border-[#C5A059]/50 bg-[#0B0B0B] px-4 py-2">
+            <Sparkles className="w-3.5 h-3.5 text-[#C5A059]" />
+            <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.26em] text-[#D8B979]">
+              UARSH · Women's Fashion Collection
+            </span>
           </div>
-        </div>
-      </section>
 
+          <h1 className="font-editorial text-5xl sm:text-6xl lg:text-7xl font-normal leading-[1.08] tracking-tight text-white">
+            UARSH —{" "}
+            <span className="italic text-[#D8B979]">
+              Elegance
+            </span>
+            {" "}in Every Stitch.
+          </h1>
+
+          <p className="text-base sm:text-lg text-white/70 leading-relaxed max-w-lg font-light">
+            Discover timeless women's clothing, beautifully crafted designs,
+            elegant details, and refined fabrics from the UARSH collection.
+          </p>
+
+          <div className="flex flex-wrap items-center gap-4 pt-3">
+            <Link
+              href="/shop"
+              className="px-7 sm:px-8 py-4 bg-[#C5A059] text-[#0B0B0B] text-xs uppercase tracking-[0.18em] font-semibold hover:bg-[#D8B979] transition-colors inline-flex items-center gap-2.5"
+            >
+              Explore UARSH Collection
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+
+            <Link
+              href="/categories"
+              className="px-8 py-4 border border-white/30 text-white text-xs uppercase tracking-[0.22em] hover:border-[#C5A059] hover:text-[#D8B979] transition-colors"
+            >
+              Shop Now
+            </Link>
+          </div>
+        </motion.div>
+      </div>
+    </div>
+
+    {/* RIGHT IMAGE */}
+    <div className="relative order-2 min-h-[380px] lg:min-h-full overflow-hidden">
+      <Image
+        src="/images/uarsh-001.jpg"
+        alt="UARSH Women's Fashion Collection"
+        fill
+        priority
+        sizes="(max-width: 1024px) 100vw, 50vw"
+        className="object-cover object-center"
+      />
+
+      <div className="absolute inset-0 bg-gradient-to-t from-[#0B0B0B]/30 to-transparent lg:bg-gradient-to-l lg:from-transparent lg:to-[#0B0B0B]/15" />
+
+      <div className="absolute bottom-7 right-7 border border-white/30 bg-black/30 backdrop-blur-sm px-5 py-3">
+        <span className="text-[10px] tracking-[0.25em] uppercase text-[#D8B979]">
+          UARSH · Timeless Elegance
+        </span>
+      </div>
+    </div>
+
+  </div>
+</section>
       {/* 2. Pillars of the Maison */}
       <section className="bg-white border-b border-black/8">
         <div className="luxury-container py-8 grid grid-cols-1 md:grid-cols-3 gap-6 divide-y md:divide-y-0 md:divide-x divide-black/8">
