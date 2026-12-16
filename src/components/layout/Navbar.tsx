@@ -19,8 +19,11 @@ import { MobileDrawer } from "./MobileDrawer";
 
 const NAV_LINKS = [
   { href: "/", label: "Home" },
+  { href: "/categories/womens-clothing", label: "Women" },
+  { label: "Men", comingSoon: true },
+  { label: "Kids", comingSoon: true },
+  { label: "Accessories", comingSoon: true },
   { href: "/shop", label: "Shop" },
-  { href: "/categories", label: "Categories" },
   { href: "/wishlist", label: "Wishlist" },
 ];
 
@@ -69,31 +72,44 @@ export function Navbar() {
 
             <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-7">
               {NAV_LINKS.map((link) => {
-                const isActive =
-                  link.href === "/"
-                    ? pathname === "/"
-                    : pathname.startsWith(link.href);
-                return (
-                  <Link
-                    key={link.href}
-                    href={link.href}
-                    className={cn(
-                      "text-xs uppercase tracking-[0.18em] transition-colors relative py-1",
-                      isActive
-                        ? "text-[#0B0B0B] font-semibold"
-                        : "text-[#6E6A63] hover:text-[#0B0B0B]"
-                    )}
-                  >
-                    {link.label}
-                    {isActive && (
-                      <motion.span
-                        layoutId="nav-underline"
-                        className="absolute bottom-0 left-0 right-0 h-[1.5px] bg-[#C5A059]"
-                      />
-                    )}
-                  </Link>
-                );
-              })}
+  if (link.comingSoon) {
+    return (
+      <span
+        key={link.label}
+        title="Coming Soon"
+        className="text-xs uppercase tracking-[0.18em] text-[#A8A197] cursor-not-allowed whitespace-nowrap"
+      >
+        {link.label}
+      </span>
+    );
+  }
+
+  const isActive =
+    link.href === "/"
+      ? pathname === "/"
+      : pathname.startsWith(link.href!);
+
+  return (
+    <Link
+      key={link.href}
+      href={link.href!}
+      className={cn(
+        "text-xs uppercase tracking-[0.18em] transition-colors relative py-1 whitespace-nowrap",
+        isActive
+          ? "text-[#0B0B0B] font-semibold"
+          : "text-[#6E6A63] hover:text-[#0B0B0B]"
+      )}
+    >
+      {link.label}
+      {isActive && (
+        <motion.span
+          layoutId="nav-underline"
+          className="absolute bottom-0 left-0 right-0 h-[1.5px] bg-[#C5A059]"
+        />
+      )}
+    </Link>
+  );
+})}
               <Link
                 href="/admin"
                 className={cn(

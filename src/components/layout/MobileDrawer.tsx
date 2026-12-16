@@ -13,7 +13,6 @@ import {
   User as UserIcon,
   X,
 } from "lucide-react";
-import { CATEGORIES } from "@/data/categories";
 import { useStore } from "@/hooks/useStore";
 
 interface MobileDrawerProps {
@@ -59,7 +58,7 @@ export function MobileDrawer({ isOpen, onClose }: MobileDrawerProps) {
           >
             <div className="flex items-center justify-between px-6 py-5 border-b border-black/10">
               <span className="font-editorial text-xl tracking-[0.22em] font-semibold uppercase">
-                Luxe<span className="text-[#C5A059]">Cart</span>
+                UAR<span className="text-[#C5A059]">SH</span>
               </span>
               <button
                 type="button"
@@ -91,10 +90,10 @@ export function MobileDrawer({ isOpen, onClose }: MobileDrawerProps) {
                   Explore
                 </p>
                 {[
-                  { href: "/", label: "Home" },
-                  { href: "/shop", label: "All Collections" },
-                  { href: "/categories", label: "Categories Directory" },
-                ].map((item) => (
+  { href: "/", label: "Home" },
+  { href: "/shop", label: "Shop" },
+  { href: "/wishlist", label: "Wishlist" },
+].map((item) => (
                   <Link
                     key={item.href}
                     href={item.href}
@@ -107,24 +106,35 @@ export function MobileDrawer({ isOpen, onClose }: MobileDrawerProps) {
                 ))}
               </div>
 
-              {/* Categories */}
-              <div className="space-y-2">
-                <p className="text-[11px] uppercase tracking-[0.22em] text-[#6E6A63] mb-3">
-                  Departments
-                </p>
-                <div className="grid grid-cols-2 gap-2">
-                  {CATEGORIES.map((cat) => (
-                    <Link
-                      key={cat.slug}
-                      href={`/categories/${cat.slug}`}
-                      onClick={onClose}
-                      className="px-3 py-2 bg-white border border-black/8 text-xs uppercase tracking-[0.14em] hover:border-[#C5A059] transition-colors"
-                    >
-                      {cat.name}
-                    </Link>
-                  ))}
-                </div>
-              </div>
+              {/* Departments */}
+<div className="space-y-2">
+  <p className="text-[11px] uppercase tracking-[0.22em] text-[#6E6A63] mb-3">
+    Departments
+  </p>
+
+  <div className="space-y-1">
+    <Link
+      href="/categories/womens-clothing"
+      onClick={onClose}
+      className="flex items-center justify-between py-3 border-b border-black/8 text-sm hover:text-[#9C7938]"
+    >
+      Women
+      <ChevronRight className="w-4 h-4 text-[#C5A059]" />
+    </Link>
+
+    {["Men", "Kids", "Accessories"].map((item) => (
+      <div
+        key={item}
+        className="flex items-center justify-between py-3 border-b border-black/8 text-sm text-[#A8A197]"
+      >
+        {item}
+        <span className="text-[9px] uppercase tracking-wider text-[#9C7938]">
+          Coming Soon
+        </span>
+      </div>
+    ))}
+  </div>
+</div>
 
               {/* Client & Admin Links */}
               <div className="space-y-2.5 pt-2 border-t border-black/10">
