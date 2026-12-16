@@ -66,7 +66,7 @@ export function HomeClient() {
             </Link>
 
             <Link
-              href="/categories"
+              href="/shop"
               className="px-8 py-4 border border-white/30 text-white text-xs uppercase tracking-[0.22em] hover:border-[#C5A059] hover:text-[#D8B979] transition-colors"
             >
               Shop Now
