@@ -272,7 +272,7 @@ confidence, grace, and individuality.
             </p>
             <div className="grid grid-cols-2 gap-6 pt-3 border-t border-white/12">
               <div>
-                <p className="font-editorial text-3xl text-[#C5A059]">14+</p>
+                <p className="font-editorial text-3xl text-[#C5A059]">74+</p>
                 <p className="text-xs uppercase tracking-[0.16em] text-white/60 mt-1">
                   Exclusive Designs
                 </p>
