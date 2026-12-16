@@ -43,11 +43,10 @@ export function HomeClient() {
             </span>
           </div>
 
-          <h1 className="font-editorial text-5xl sm:text-5xl lg:text-5xl xl:text-5xl font-normal leading-[1.08] tracking-tight text-white">
-  <span className="block">UARSH —</span>
-  <span className="block lg:whitespace-nowrap">
-    <span className="italic text-[#D8B979]">Elegance</span>
-    {" "}in Every Stitch.
+          <h1 className="font-editorial text-5xl sm:text-6xl lg:text-6xl font-normal leading-[1.08] tracking-tight text-white">
+  <span className="block">Quiet Permanence,</span>
+  <span className="block italic text-[#D8B979]">
+    Crafted for Now.
   </span>
 </h1>
 
@@ -82,12 +81,13 @@ export function HomeClient() {
   style={{ position: "relative" }}
 >
       <Image
-        src="/images/uarsh-001.jpg"
+        src="/images/uarsh-hero.png"
         alt="UARSH Women's Fashion Collection"
         fill
         priority
+        unoptimized
         sizes="(max-width: 1024px) 100vw, 50vw"
-        className="object-cover object-center"
+        className="object-cover object-[75%_center]"
       />
 
       <div className="absolute inset-0 bg-gradient-to-t from-[#0B0B0B]/30 to-transparent lg:bg-gradient-to-l lg:from-transparent lg:to-[#0B0B0B]/15" />

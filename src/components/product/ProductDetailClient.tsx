@@ -267,7 +267,7 @@ export function ProductDetailClient({ slug }: { slug: string }) {
       alert("Please select a size before placing your order.");
     }
   }}
-  href={`https://wa.me/923329090619?text=${encodeURIComponent(
+  href={`https://wa.me/923102277788?text=${encodeURIComponent(
     `Assalam o Alaikum! I want to order this UARSH design.
 
 Design: ${product.name}
